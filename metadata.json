@@ -1,0 +1,6 @@
+{
+  "name": "SkyDrop Arena",
+  "description": "An original 3D third-person battle-royale prototype featuring glider drop mechanics, dynamic low-poly island environments, modular inventory, smart bot combat, circular storm safety loops, and persistent statistics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
